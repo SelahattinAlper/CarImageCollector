@@ -1,0 +1,6 @@
+﻿.venv/
+.idea/
+__pycache__/
+*.pt
+egitim_seti*/
+egitim_cikti*/

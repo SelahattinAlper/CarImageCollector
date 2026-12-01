@@ -1,0 +1,19 @@
+﻿# Görsel toplama (image_collector.py)
+ddgs>=9.16
+requests>=2.32
+transformers>=5.0
+ultralytics>=8.4
+
+# Model / görüntü işleme
+torch>=2.6
+torchvision>=0.21
+timm>=1.0
+numpy>=2.0
+pillow>=11.0
+
+# Değerlendirme (predict.py)
+scikit-learn>=1.6
+matplotlib>=3.9
+
+# Web arayüzü (gradio_arayuz.py)
+gradio>=6.0
